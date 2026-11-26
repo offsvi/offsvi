@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=blue&size=35&left=true&vCenter=true&width=1000&lines=Olá,+Cash+Rules+Everything+Around+Me+🤑!!!)](https://git.io/typing-svg) 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=blue&size=35&left=true&vCenter=true&width=1000&lines=+Cash+Rules+Everything+Around+Me+🤑!!!)](https://git.io/typing-svg) 
 
 
 Here are some ideas to get you started: 
