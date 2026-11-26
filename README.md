@@ -5,14 +5,11 @@ Here are some ideas to get you started:
 
 -  Santander technology   
 -  Certificações: Microsoft AZ-900 | MS-900 | SC 900 | AI 900
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats-sigma-five.vercel.app/api?username=offsvi&show_icons=true&count_private=true&hide_border=true&title_color=white&icon_color=white&text_color=c9d1d9&bg_color=0d1117" alt="Vitor Oliveira github stats"/> 
-  <img width="41%" height="195px" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=offsvi&layout=compact&hide_border=true&title_color=dark&text_color=c9d1d9&bg_color=0d1117"/>
-</div>
+
 
 ##
 
-<h3 align="center">Tecnologias 🛠</h3>
+<h3 align="center">🛠</h3>
 
 <div align="center" style="display: inline_block"><br>
   <img align="center" alt="Rafa-Ts" height="50" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
